@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class FormScreen extends StatefulWidget {
   const FormScreen({super.key});
@@ -33,7 +34,8 @@ class _FormScreenState extends State<FormScreen> {
           const SizedBox(height: 20),
           ElevatedButton(
             onPressed: () {
-              Navigator.pop(context, _nameController.text);
+              // Navigator.pop(context, _nameController.text);
+              context.pop(_nameController.text);
             },
             child: const Text('Enviar'),
           ),

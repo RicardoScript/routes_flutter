@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'form_screen.dart';
 
 class SettingsScreen extends StatefulWidget {
@@ -48,7 +49,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
             ElevatedButton.icon(
               onPressed: () {
-                Navigator.pop(context);
+                // Navigator.pop(context);
+                context.pop();
               },
               label: const Text('Regresar'),
               icon: const Icon(Icons.arrow_back),

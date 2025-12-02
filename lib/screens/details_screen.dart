@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class DetailsScreen extends StatelessWidget {
   const DetailsScreen({super.key});
@@ -24,7 +25,8 @@ class DetailsScreen extends StatelessWidget {
 
             ElevatedButton.icon(
               onPressed: () {
-                Navigator.pop(context);
+                // Navigator.pop(context);
+                context.pop();
               },
               icon: const Icon(Icons.arrow_back),
               label: const Text('Regresar'),
